@@ -384,6 +384,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
+            },},{id: "news-open-code-decoding-motor-imagery-from-eeg",
+          title: 'Open code: decoding motor imagery from EEG',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/motor-imagery-decoding-code/";
             },},{id: "news-launch-of-the-cidade-madura-extension-project",
           title: 'Launch of the Cidade Madura extension project',
           description: "",
@@ -404,16 +409,26 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/neuroseizure-eeg-software-registration/";
+            },},{id: "news-open-code-one-neuron-versus-a-population",
+          title: 'Open code: one neuron versus a population',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/population-coding-code/";
             },},{id: "news-scoping-review-published-in-cognitive-computation",
           title: 'Scoping review published in Cognitive Computation',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/cognitive-computation-published/";
-            },},{id: "news-three-open-source-research-repositories",
-          title: 'Three open-source research repositories',
+            },},{id: "news-open-code-what-does-eeg-add-to-demographics-in-alzheimer-39-s-disease",
+          title: 'Open code: what does EEG add to demographics in Alzheimer&amp;#39;s disease?',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/open-source-repositories/";
+              window.location.href = "/news/eeg-alzheimer-demographics-code/";
+            },},{id: "news-open-code-does-wiring-predict-function-in-the-fly-brain",
+          title: 'Open code: does wiring predict function in the fly brain?',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/drosophila-connectome-code/";
             },},{id: "projects-ccn-scoping-review",
           title: 'CCN Scoping Review',
           description: "Mapping a decade of advances, paradigm shifts and new frontiers in computational cognitive neuroscience.",
@@ -429,6 +444,26 @@ ninja.data = [{
           description: "My research line on how brain regions communicate, measured with EEG, from connectivity methods to cognition, aging and disease.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/eeg-brain-connectivity/";
+            },},{id: "projects-fly-optic-lobe-connectome",
+          title: 'Fly Optic Lobe Connectome',
+          description: "Does wiring predict function? Structural receptive fields and the limits of a connectome in the Drosophila optic lobe.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/drosophila-optic-lobe-connectome/";
+            },},{id: "projects-eeg-beyond-demographics-in-alzheimer-39-s-disease",
+          title: 'EEG Beyond Demographics in Alzheimer&amp;#39;s Disease',
+          description: "What does resting-state EEG add to age, sex and education in Alzheimer&#39;s disease? Incremental value, confounding and transportability across two cohorts.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/eeg-alzheimer-demographics/";
+            },},{id: "projects-neural-population-coding",
+          title: 'Neural Population Coding',
+          description: "One neuron versus a population. Decoding stimulus direction from simulated cosine-tuned neurons with Poisson noise.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/neural-population-coding/";
+            },},{id: "projects-motor-imagery-decoding",
+          title: 'Motor Imagery Decoding',
+          description: "Decoding imagined left- and right-hand movements from EEG, comparing classical machine learning with deep learning across subjects.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/motor-imagery-decoding/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
