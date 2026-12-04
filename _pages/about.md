@@ -161,6 +161,18 @@ I am an undergraduate Psychology student at the State University of Paraíba (UE
           </div>
         </div>
       </div>
+      <div class="col-8 col-md-4">
+        <div class="card h-100 shadow-sm clickable-card" style="white-space: normal;">
+          <img src="assets/img/project_brainlat_xai.jpg" class="card-img-top" alt="Explainable EEG classifier for Alzheimer's disease">
+          <div class="card-body">
+            <h6 class="card-title" style="font-weight: bold; color: #007bff;">
+              <a href="{{ '/projects/explainable-eeg-alzheimer/' | relative_url }}" class="stretched-link">Explainable EEG Classifier for AD</a>
+            </h6>
+            <p class="card-text" style="font-size: 0.85rem;">Separating Alzheimer's disease from healthy controls with resting-state EEG in the BrainLat cohort, with participant-level validation and SHAP explanations.</p>
+            <span class="badge badge-light">Apr 2026</span> <span class="badge badge-light"><i class="fa-brands fa-github"></i> Open code</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
