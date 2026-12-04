@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research projects at NUTES / NeuroComp.
 nav: false
 nav_order: 3
-display_categories: [research]
+display_categories: [research, open-source]
 horizontal: false
 ---
 

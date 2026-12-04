@@ -109,6 +109,63 @@ I am an undergraduate Psychology student at the State University of Paraíba (UE
 </div>
 
 <div style="margin-top: 4rem;">
+  <h3 style="text-align: center; margin-bottom: 2rem;">Open-Source Studies</h3>
+  <!-- Completed computational studies with public code. Each card opens its project page (files in _projects/, category open-source). -->
+  <div class="container" style="overflow-x: auto; white-space: nowrap; padding-bottom: 20px;">
+    <div class="row flex-nowrap">
+      <div class="col-8 col-md-4">
+        <div class="card h-100 shadow-sm clickable-card" style="white-space: normal;">
+          <img src="assets/img/project_drosophila.jpg" class="card-img-top" alt="Fly optic lobe connectome">
+          <div class="card-body">
+            <h6 class="card-title" style="font-weight: bold; color: #007bff;">
+              <a href="{{ '/projects/drosophila-optic-lobe-connectome/' | relative_url }}" class="stretched-link">Fly Optic Lobe Connectome</a>
+            </h6>
+            <p class="card-text" style="font-size: 0.85rem;">Does wiring predict function? Structural receptive fields and the limits of a connectome in the <i>Drosophila</i> optic lobe (FlyWire).</p>
+            <span class="badge badge-light">Dec 2026</span> <span class="badge badge-light"><i class="fa-brands fa-github"></i> Open code</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-8 col-md-4">
+        <div class="card h-100 shadow-sm clickable-card" style="white-space: normal;">
+          <img src="assets/img/project_eeg_ad.jpg" class="card-img-top" alt="EEG beyond demographics in Alzheimer's disease">
+          <div class="card-body">
+            <h6 class="card-title" style="font-weight: bold; color: #007bff;">
+              <a href="{{ '/projects/eeg-alzheimer-demographics/' | relative_url }}" class="stretched-link">EEG Beyond Demographics in AD</a>
+            </h6>
+            <p class="card-text" style="font-size: 0.85rem;">What resting-state EEG adds to age, sex and education in Alzheimer's disease: incremental value, confounding and transportability across two cohorts.</p>
+            <span class="badge badge-light">Nov 2026</span> <span class="badge badge-light"><i class="fa-brands fa-github"></i> Open code</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-8 col-md-4">
+        <div class="card h-100 shadow-sm clickable-card" style="white-space: normal;">
+          <img src="assets/img/project_population_coding.jpg" class="card-img-top" alt="Neural population coding">
+          <div class="card-body">
+            <h6 class="card-title" style="font-weight: bold; color: #007bff;">
+              <a href="{{ '/projects/neural-population-coding/' | relative_url }}" class="stretched-link">Neural Population Coding</a>
+            </h6>
+            <p class="card-text" style="font-size: 0.85rem;">One neuron versus a population: decoding stimulus direction from simulated cosine-tuned neurons with Poisson noise.</p>
+            <span class="badge badge-light">Oct 2026</span> <span class="badge badge-light"><i class="fa-brands fa-github"></i> Open code</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-8 col-md-4">
+        <div class="card h-100 shadow-sm clickable-card" style="white-space: normal;">
+          <img src="assets/img/project_motor_imagery.jpg" class="card-img-top" alt="Motor imagery decoding">
+          <div class="card-body">
+            <h6 class="card-title" style="font-weight: bold; color: #007bff;">
+              <a href="{{ '/projects/motor-imagery-decoding/' | relative_url }}" class="stretched-link">Motor Imagery Decoding</a>
+            </h6>
+            <p class="card-text" style="font-size: 0.85rem;">Decoding imagined left- and right-hand movements from EEG across subjects: classical machine learning versus deep learning.</p>
+            <span class="badge badge-light">Apr – May 2026</span> <span class="badge badge-light"><i class="fa-brands fa-github"></i> Open code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 4rem;">
   <h3 style="text-align: center; margin-bottom: 2rem;">Featured Publications</h3>
 
   <!-- Most recent first. 17th CCNEC: Sep 15-17, 2026 · Cognitive Computation acceptance: Sep 8, 2026 -->
