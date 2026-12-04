@@ -464,6 +464,11 @@ ninja.data = [{
           description: "Decoding imagined left- and right-hand movements from EEG, comparing classical machine learning with deep learning across subjects.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/motor-imagery-decoding/";
+            },},{id: "projects-explainable-eeg-classifier-for-alzheimer-39-s-disease",
+          title: 'Explainable EEG Classifier for Alzheimer&amp;#39;s Disease',
+          description: "An explainable machine learning pipeline that separates Alzheimer&#39;s disease from healthy controls with resting-state EEG in the BrainLat cohort.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/explainable-eeg-alzheimer/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
