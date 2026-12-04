@@ -409,6 +409,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/cognitive-computation-published/";
+            },},{id: "news-three-open-source-research-repositories",
+          title: 'Three open-source research repositories',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/open-source-repositories/";
             },},{id: "projects-ccn-scoping-review",
           title: 'CCN Scoping Review',
           description: "Mapping a decade of advances, paradigm shifts and new frontiers in computational cognitive neuroscience.",
