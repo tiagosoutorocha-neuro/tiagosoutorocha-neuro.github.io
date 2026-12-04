@@ -10,6 +10,7 @@ images:
   - src: news/population-coding-cover.jpg
     caption: "Decoding accuracy grows with the number of neurons"
 hide_gallery: true
+cover: project_population_coding.jpg # card picture; the carousel uses the image above
 links:
   - label: PROJECT PAGE
     url: /projects/neural-population-coding/

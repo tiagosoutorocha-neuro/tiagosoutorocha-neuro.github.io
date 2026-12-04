@@ -10,6 +10,7 @@ images:
   - src: news/eeg-ad-cover.jpg
     caption: "Two cohorts, one harmonised EEG pipeline, three research questions"
 hide_gallery: true
+cover: project_eeg_ad.jpg # card picture; the carousel uses the image above
 links:
   - label: PROJECT PAGE
     url: /projects/eeg-alzheimer-demographics/

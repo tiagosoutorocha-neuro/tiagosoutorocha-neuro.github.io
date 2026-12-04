@@ -10,6 +10,7 @@ images:
   - src: news/drosophila-cover.jpg
     caption: "Tm1 → Dm3 → TmY circuit of the fly optic lobe · FlyWire connectome"
 hide_gallery: true
+cover: project_drosophila.jpg # card picture; the carousel uses the image above
 links:
   - label: PROJECT PAGE
     url: /projects/drosophila-optic-lobe-connectome/

@@ -10,6 +10,7 @@ images:
   - src: news/motor-imagery-cover.jpg
     caption: "Motor imagery decoding: machine learning vs deep learning"
 hide_gallery: true
+cover: project_motor_imagery.jpg # card picture; the carousel uses the image above
 links:
   - label: PROJECT PAGE
     url: /projects/motor-imagery-decoding/
